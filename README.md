@@ -39,4 +39,8 @@ My goal is to become a skilled software developer and build practical applicatio
 ## Contact
 
 - **GitHub:** https://github.com/jixiicode
+<<<<<<< HEAD
 - **Email:** jiyaaraisinghani@gmail.com
+=======
+- **Email:** j
+>>>>>>> e0492fa681ebe895160de4c997ed9ec76fcf905d
